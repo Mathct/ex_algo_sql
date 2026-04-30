@@ -26,4 +26,4 @@ function rechercheIterative(array $tab, int $cible): int {
     return -1;
 }
 
-rechercheIterative(tab, 599);
+rechercheIterative(tab, 56);
