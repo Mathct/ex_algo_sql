@@ -11,8 +11,8 @@ function aplatir($tab) {
             
         $sousTableau = aplatir($element);
                       
-        foreach ($sousTableau as $val) {
-            $resultat[] = $val;
+        foreach ($sousTableau as $value) {
+            $resultat[] = $value;
         }
         } 
         
